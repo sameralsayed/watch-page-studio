@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WatchPage Studio | Original Video Watch Experience</title>
+    <meta
+      name="description"
+      content="WatchPage Studio is an original responsive video watch-page web app with a player shell, creator metadata, comments, related videos, SVG icons, jQuery interactions, and SEO-ready markup."
+    />
+    <meta
+      name="keywords"
+      content="video watch page, responsive video player page, comments layout, related videos, HTML5, CSS3, SVG, Bootstrap, jQuery, JavaScript, SEO web app"
+    />
+    <meta name="author" content="SAMER SAEID" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0f0f10" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="WatchPage Studio | Original Video Watch Experience" />
+    <meta
+      property="og:description"
+      content="An original watch-page style interface with a cinematic player, creator panel, comments, and related content."
+    />
+    <meta property="og:site_name" content="WatchPage Studio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="WatchPage Studio | Original Video Watch Experience" />
+    <meta
+      name="twitter:description"
+      content="An original responsive video watch page built with HTML5, CSS3, SVG, jQuery, JavaScript, and Bootstrap."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Motion Study: Night Signals",
+        "description": "An original watch-page demo featuring a cinematic player shell, creator metadata, comments, and related videos.",
+        "author": {
+          "@type": "Person",
+          "name": "SAMER SAEID"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "WatchPage Studio"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container-fluid shell-container">
+        <div class="topbar-inner">
+          <a class="brand" href="#top">
+            <span class="brand-icon">
+              <svg class="icon"><use href="icons.svg#play"></use></svg>
+            </span>
+            <span>WatchPage Studio</span>
+          </a>
+
+          <div class="search-bar">
+            <svg class="icon"><use href="icons.svg#search"></use></svg>
+            <input type="search" placeholder="Search videos or creators" />
+          </div>
+
+          <div class="topbar-actions">
+            <button class="icon-btn" type="button" aria-label="Notifications">
+              <svg class="icon"><use href="icons.svg#bell"></use></svg>
+            </button>
+            <div class="avatar-badge">SS</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="page-main">
+      <div class="container-fluid shell-container">
+        <div class="watch-grid">
+          <section class="main-column">
+            <article class="player-card">
+              <div class="player-stage">
+                <div class="player-backdrop"></div>
+                <div class="player-overlay"></div>
+
+                <div class="player-content">
+                  <div class="player-top">
+                    <span class="live-chip">Editorial Pick</span>
+                    <button id="theaterToggle" class="icon-btn soft-btn" type="button" aria-label="Toggle theater mode">
+                      <svg class="icon"><use href="icons.svg#expand"></use></svg>
+                    </button>
+                  </div>
+
+                  <div class="player-center">
+                    <button id="playToggle" class="play-btn" type="button" aria-label="Play or pause">
+                      <svg class="icon icon-large"><use href="icons.svg#pause"></use></svg>
+                    </button>
+                  </div>
+
+                  <div class="player-bottom">
+                    <div class="timeline-wrap">
+                      <div class="timeline-track">
+                        <div id="timelineFill" class="timeline-fill"></div>
+                      </div>
+                    </div>
+                    <div class="player-controls">
+                      <div class="controls-left">
+                        <button id="miniPlayToggle" class="icon-btn soft-btn" type="button" aria-label="Play or pause">
+                          <svg class="icon"><use href="icons.svg#pause"></use></svg>
+                        </button>
+                        <button id="muteToggle" class="icon-btn soft-btn" type="button" aria-label="Toggle sound">
+                          <svg class="icon"><use href="icons.svg#volume"></use></svg>
+                        </button>
+                        <span class="time-readout"><span id="currentTime">03:21</span> / 09:48</span>
+                      </div>
+                      <div class="controls-right">
+                        <button class="icon-btn soft-btn" type="button" aria-label="Captions">
+                          <svg class="icon"><use href="icons.svg#captions"></use></svg>
+                        </button>
+                        <button class="icon-btn soft-btn" type="button" aria-label="Settings">
+                          <svg class="icon"><use href="icons.svg#gear"></use></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <section class="video-detail">
+              <span class="eyebrow">Video Essay · Visual Storytelling</span>
+              <h1>Motion Study: Night Signals and the rhythm of urban light</h1>
+
+              <div class="meta-row">
+                <div class="channel-block">
+                  <div class="channel-avatar">NS</div>
+                  <div>
+                    <h2>Night Signal</h2>
+                    <p>1.48M subscribers</p>
+                  </div>
+                  <button class="subscribe-btn" type="button">Subscribe</button>
+                </div>
+
+                <div class="action-group">
+                  <button id="likeButton" class="pill-btn active" type="button">
+                    <svg class="icon"><use href="icons.svg#thumb-up"></use></svg>
+                    <span id="likeCount">128K</span>
+                  </button>
+                  <button id="shareButton" class="pill-btn" type="button">
+                    <svg class="icon"><use href="icons.svg#share"></use></svg>
+                    <span id="shareCount">21K</span>
+                  </button>
+                  <button class="pill-btn" type="button">
+                    <svg class="icon"><use href="icons.svg#save"></use></svg>
+                    <span>Save</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="description-card">
+                <strong>2.4M views · Premiered 5 days ago</strong>
+                <p>
+                  A cinematic study of reflections, transit noise, and how city lights become a visual
+                  language after midnight. This original watch-page demo focuses on layout rhythm,
+                  hierarchy, and interaction design.
+                </p>
+              </div>
+            </section>
+
+            <section class="comments-section">
+              <div class="section-header">
+                <div>
+                  <h2>Comments</h2>
+                  <p><span id="commentCounter">324</span> responses</p>
+                </div>
+                <button id="sortComments" class="pill-btn small-pill" type="button">Top comments</button>
+              </div>
+
+              <form id="commentForm" class="comment-form">
+                <div class="comment-avatar wide-avatar">Y</div>
+                <div class="comment-form-main">
+                  <label class="visually-hidden" for="commentInput">Add a comment</label>
+                  <input
+                    id="commentInput"
+                    class="form-control"
+                    type="text"
+                    maxlength="160"
+                    placeholder="Add a public comment..."
+                  />
+                  <div class="comment-form-actions">
+                    <button id="cancelComment" class="btn btn-secondary-alt" type="button">Cancel</button>
+                    <button class="btn btn-primary-alt" type="submit">Comment</button>
+                  </div>
+                </div>
+              </form>
+
+              <div id="commentList" class="comment-list">
+                <article class="comment-item">
+                  <div class="comment-avatar">A</div>
+                  <div class="comment-body">
+                    <h3>@afterframe</h3>
+                    <p>The pacing and contrast in this layout feel intentional all the way through.</p>
+                    <span>8 hours ago</span>
+                  </div>
+                </article>
+                <article class="comment-item">
+                  <div class="comment-avatar">L</div>
+                  <div class="comment-body">
+                    <h3>@lightfold</h3>
+                    <p>This makes the watch-page format feel cleaner and more cinematic.</p>
+                    <span>11 hours ago</span>
+                  </div>
+                </article>
+                <article class="comment-item">
+                  <div class="comment-avatar">C</div>
+                  <div class="comment-body">
+                    <h3>@colorphase</h3>
+                    <p>Great use of spacing. The related rail and comments balance the player well.</p>
+                    <span>1 day ago</span>
+                  </div>
+                </article>
+              </div>
+            </section>
+          </section>
+
+          <aside class="side-column">
+            <section class="related-head">
+              <div>
+                <span class="eyebrow">Watch next</span>
+                <h2>Related videos</h2>
+              </div>
+              <button id="shuffleRelated" class="pill-btn small-pill" type="button">Shuffle</button>
+            </section>
+
+            <section id="relatedList" class="related-list">
+              <article class="related-card">
+                <div class="related-thumb thumb-one"><span>14:05</span></div>
+                <div class="related-meta">
+                  <h3>Frame by frame: designing tension with stillness</h3>
+                  <p>Signal Process</p>
+                  <span>812K views</span>
+                </div>
+              </article>
+              <article class="related-card">
+                <div class="related-thumb thumb-two"><span>22:18</span></div>
+                <div class="related-meta">
+                  <h3>Inside the edit: layering pace, sound, and atmosphere</h3>
+                  <p>Studio Margin</p>
+                  <span>276K views</span>
+                </div>
+              </article>
+              <article class="related-card">
+                <div class="related-thumb thumb-three"><span>09:47</span></div>
+                <div class="related-meta">
+                  <h3>The visual grammar of transit signs and late-night routes</h3>
+                  <p>Urban Current</p>
+                  <span>624K views</span>
+                </div>
+              </article>
+              <article class="related-card">
+                <div class="related-thumb thumb-four"><span>18:51</span></div>
+                <div class="related-meta">
+                  <h3>Why quiet scenes often carry the strongest emotional weight</h3>
+                  <p>Slow Frame Lab</p>
+                  <span>390K views</span>
+                </div>
+              </article>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container-fluid shell-container">
+        <div class="footer-inner">
+          <p>
+            <strong>SAMER SAEID</strong> Made by ♥️
+            <a href="https://bio.link/samer" target="_blank" rel="noopener noreferrer">
+              https://bio.link/samer
+            </a>
+          </p>
+          <p>Copyright SAMER SAEID</p>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js"></script>
+  </body>
+</html>
